@@ -6,5 +6,5 @@ behave-restful
 bolt-ta
 conttest
 coverage
-pytest
 pytest-cov
+python-dotenv>=1.0.0
