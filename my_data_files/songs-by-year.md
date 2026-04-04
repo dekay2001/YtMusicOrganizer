@@ -1,6 +1,10 @@
 # Songs by Year
 
-**Total songs:** 1615 | **With year:** 1494 | **No year:** 121
+**Total songs:** 1615 | **With year:** 1524 | **No year:** 91
+
+## 1954 (1 songs)
+
+- **Fritz Reiner** — Also sprach Zarathustra - excerpt (Richard Strauss) — *Classics at the Movies*
 
 ## 1956 (1 songs)
 
@@ -13,11 +17,13 @@
 
 ## 1966 (2 songs)
 
+- **E. Power Biggs** — Fugue in G Minor, BWV 578 — *Bach: Greatest Hits*
 - **Frank Sinatra** — It Was a Very Good Year
 - **Frank Sinatra** — Luck be a Lady
 
-## 1968 (3 songs)
+## 1968 (4 songs)
 
+- **Al Wilson** — The Snake — *Halloween Party: 16 Scary Songs*
 - **Jimi Hendrix** — Foxy Lady — *Wayne's World*
 - **Steppenwolf** — Born to be Wild — *Everybody's Next One*
 - **The Band** — The Weight (2000 - Remaster) — *Music From Big Pink*
@@ -68,12 +74,18 @@
 - **The Rolling Stones** — Love is Strong — *Hot Rocks 1964-1971 (Disc 2)*
 - **The Rolling Stones** — Miss You — *Hot Rocks 1964-1971 (Disc 2)*
 
+## 1974 (1 songs)
+
+- **Linda Ronstadt** — You're No Good — *Super 70's Disc 2*
+
 ## 1975 (1 songs)
 
 - **Heart** — Crazy On You — *Dreamboat Annie*
+- **Hot Chocolate** — You Sexy Thing — *Rat Race*
 
-## 1976 (7 songs)
+## 1976 (8 songs)
 
+- **** — Movie Themes - Rocky Theme Song.mp3
 - **Bob Marley** — Don't worry, be happy — *Legend*
 - **Bob Marley** — Looking In Your Big Brown Eyes — *Legend*
 - **Bob Marley** — One Love.mp3 — *Legend*
@@ -87,8 +99,9 @@
 - **Electric Light Orchestra** — Mr. Blue Sky — *Out Of The Blue*
 - **StarWars** — Imperial March — *StarWars Soundtrack*
 
-## 1978 (6 songs)
+## 1978 (7 songs)
 
+- **** — Superman
 - **Kenny Rogers** — Lady
 - **Steve Miller Band** — Abracadabra — *Greatest Hits 1974-1978*
 - **Steve Miller Band** — Dance Dance Dance — *Greatest Hits 1974-1978*
@@ -104,7 +117,7 @@
 
 - **Kenny G** — We Three Kings-Carol of th.mp3
 
-## 1981 (2 songs)
+## 1981 (4 songs)
 
 - **J Geils Band** — Centerfold
 - **Phil Collins** — I Can Feel It Coming
@@ -114,7 +127,7 @@
 - **Eagles** — Hotel California — *Eagles Greatest Hits, Vol. 2*
 - **Eagles** — Hotel California — *Eagles Greatest Hits, Vol. 2*
 
-## 1983 (6 songs)
+## 1983 (7 songs)
 
 - **Flashdance** — Maniac
 - **John Williams** — Star Wars: Main Theme — *Star Wars Trilogy*
@@ -134,16 +147,18 @@
 - **Jimmy Buffett** — Margaritaville — *Songs You Know By Heart*
 - **Tears for Fears** — Shout
 
-## 1986 (5 songs)
+## 1986 (6 songs)
 
 - **Bon Jovi** — Living on a Prayer — *Slippery When Wet*
 - **Bon Jovi** — Wanted Dead Or Alive
 - **Bon Jovi** — You Give Love a Bad Name
 - **Clarance Carter** — Stroken
 - **Fishbone** — Let The Good Times Roll — *The Mask Soundtrack*
+- **Run DMC** — Its Tricky — *Cant Hardly Wait*
 
-## 1987 (15 songs)
+## 1987 (18 songs)
 
+- **** — Movie Themes - Predator.mp3
 - **Gun's N Roses** — Sweet Child 'O Mine — *Appetite for Destruction*
 - **Michael Jackson** — Beat It — *Bad*
 - **Michael Jackson** — BillyJean — *Bad*
@@ -160,7 +175,8 @@
 - **Tone-Loc** — The Homies — *Loc-ed After Dark*
 - **Tone-Loc** — Wild Thing — *Loc-ed After Dark*
 
-## 1988 (6 songs)
+
+## 1988 (7 songs)
 
 - **Guns & Roses** — Knocking On Heaven' — *Lies*
 - **Guns 'N' Roses** — November Rain — *Lies*
@@ -174,15 +190,17 @@
 - **Faith No More** — Epic
 - **Tesla** — Love Song — *The Great Radio Controversy*
 
-## 1990 (4 songs)
+## 1990 (5 songs)
 
 - **** — Eye Of The Tiger — *Rocky Theme*
 - **Digital Underground** — The Humpty Dance
 - **J-Kwon** — Tipsy
 - **MC Hammer** — Too Legit To Quit
 
-## 1991 (10 songs)
+## 1991 (12 songs)
 
+- **Vanilla Ice** — Ninja Rap — *Teenage Mutant Ninja Turtles 2 - The Secret Of The Ooze - Soundtrack*
+- **** — Robin Hood Prince Of Thieves Theme
 - **Alice Cooper** — Feed My Frankenstein — *Wayne's World*
 - **Boyz II Men** — Motownphilly — *Cooleyhighharmony*
 - **Harry Connick, Jr.** — (I Could Only) Whisper Your Name — *The Mask Soundtrack*
@@ -193,15 +211,24 @@
 - **Metallica** — Turn The Page — *Metallica*
 - **Nirvana** — Come As You Are — *Nevermind*
 - **Nirvana** — Smells Like Teens Spirit — *Never Mind*
+- **Orchestra On The Half Shell** — Cowabunga — *Teenage Mutant Ninja Turtles 2 - The Secret Of The Ooze - Soundtrack*
+- **Orchestra On The Half Shell** — Tokka And Rahzar - The Monster Mix — *Teenage Mutant Ninja Turtles 2 - The Secret Of The Ooze - Soundtrack*
 
-## 1992 (25 songs)
 
+## 1992 (28 songs)
+
+- **Rhino Bucket** — Ride With Yourself — *Wayne's World*
 - **Alice In Chains** — Would? — *Dirt*
 - **Alice In Chains** — Would? — *Dirt*
 - **Black Sabbath** — Time Machine — *Wayne's World*
 - **Bulletboys** — Rock Candy — *Wayne's World*
 - **Dr. Dre** — Bitches Ain't Shit — *The Chronic*
 - **Dr. Dre** — Keep Their Heads Ringing — *The Chronic*
+- **Dr. Dre Feat. Kevin Lewis, Jewell & Rage** — The Doctor's Office — *The Chronic*
+- **Dr. Dre Feat. RBX & Colin Wolfe** — High Powered — *The Chronic*
+- **Dr. Dre Feat. Snoop Dogg & Colin Wolfe** — Fuck Wit Dre Day (And Everybody's Celebratin') — *The Chronic*
+- **Dr. Dre Feat. Snoop Dogg & Colin Wolfe** — The Chronic (Intro) — *The Chronic*
+- **Dr. Dre Feat. That Nigga Daz, Snoop Dogg, Colin Wolfe & Nate Dogg** — Deez Nuuuts — *The Chronic*
 - **Dr. Dre** — The Roach (The Chronic Outro) — *The Chronic*
 - **Dr. Dre Feat. D.O.C & Snoop Dogg** — A Nigga Witta Gun — *The Chronic*
 - **Dr. Dre Feat. D.O.C & Snoop Dogg** — Rat-Tat-Tat-Tat — *The Chronic*
@@ -222,8 +249,9 @@
 - **Tia Carrere** — Why You Wanna Break My Heart — *Wayne's World*
 - **Whitney Houston** — I Will Always Love You
 
-## 1993 (20 songs)
+## 1993 (21 songs)
 
+- **Zhané** — Hey Mr. DJ — *RNB Story, Vol. 1*
 - **Ace Of Base** — All That She Wants — *The Sign*
 - **Ace Of Base** — Don't Turn Around — *The Sign*
 - **Ace Of Base** — Happy Nation — *The Sign*
@@ -245,8 +273,27 @@
 - **Snoop Doggy Dogg-Warren G** — Word
 - **Tag Team** — Whoomp! (There It Is) — *Whoomp! (There It Is)*
 
-## 1994 (12 songs)
+## 1994 (23 songs)
 
+- **Warren G** — Regulate — *Once Upon A Time in 94*
+- **Ahmad, Ras Kass & Saafir** — Come Widdit — *All New Songs From The Motion Picture: Street Fighter*
+- **Angélique Kidjo** — Worth Fighting For — *All New Songs From The Motion Picture: Street Fighter*
+- **Anotha Level** — Rap Commando — *All New Songs From The Motion Picture: Street Fighter*
+- **CHAGE and ASKA** — Something There — *All New Songs From The Motion Picture: Street Fighter*
+- **Chuck D Introducing The Wreck League** — Rumbo N Da Jungo — *All New Songs From The Motion Picture: Street Fighter*
+- **Craig Mack** — Do You Have What It Takes — *All New Songs From The Motion Picture: Street Fighter*
+- **Ice Cube** — Street Fighter — *All New Songs From The Motion Picture: Street Fighter*
+- **LL Cool J** — Life As... — *All New Songs From The Motion Picture: Street Fighter*
+- **MC Hammer Feat. Deion Sanders** — Straight To My Feet — *All New Songs From The Motion Picture: Street Fighter*
+- **Nas** — One On One — *All New Songs From The Motion Picture: Street Fighter*
+- **The B.U.M.S** — It's A Street Fight — *All New Songs From The Motion Picture: Street Fighter*
+- **The Pharcyde** — Pandemonium — *All New Songs From The Motion Picture: Street Fighter*
+- **Paris** — Street Soldier — *All New Songs From The Motion Picture: Street Fighter*
+- **Rally Ral** — Something Kinda Funky — *All New Songs From The Motion Picture: Street Fighter*
+- **Nas** — One On One — *All New Songs From The Motion Picture: Street Fighter*
+- **The B.U.M.S** — It's A Street Fight — *All New Songs From The Motion Picture: Street Fighter*
+- **The Pharcyde** — Pandemonium — *All New Songs From The Motion Picture: Street Fighter*
+- **MC Hammer Feat. Deion Sanders** — Straight To My Feet — *All New Songs From The Motion Picture: Street Fighter*
 - **Aaliyah** — Back & Forth — *Age Ain't Nothing But a Number*
 - **Biggy Smalls** — Juicy.mp3
 - **Boys II Men** — Water Runs Dry.mp3
@@ -260,7 +307,7 @@
 - **Rusted Root** — Send Me On My Way — *When I Woke*
 - **The Notorious B.I.G.** — Juicy — *Ready To Die*
 
-## 1995 (20 songs)
+## 1995 (21 songs)
 
 - **Bone Thugs N Harmony** — Eternal — *E. 1999 Eternal*
 - **Bone Thugs N Harmony** — First of the Month — *E. 1999 Eternal*
@@ -283,7 +330,8 @@
 - **The Presidents Of The United States Of America** — Peaches — *The Presidents Of The United States Of America*
 - **Warren G & Mack 10** — I Want It All
 
-## 1996 (41 songs)
+
+## 1996 (43 songs)
 
 - **2Pac** — 2 Of Amerikaz Most Wanted — *All Eyez On Me*
 - **2Pac** — I Ain't Mad At Cha (ft. Danny Boy) — *All Eyez On Me*
@@ -327,8 +375,9 @@
 - **Sublime** — Santeria
 - **Too $hort** — Gettin' It — *Gettin' It (Album Number Ten)*
 
-## 1997 (18 songs)
+## 1997 (19 songs)
 
+- **Will Smith Feat. Coko** — Men In Black — *Big Willie Style*
 - **Busta Rhymes** — Put Your Hands Where My Eyes Could See — *When Disaster Strikes...*
 - **Cinderella** — Cinderella - Don't Know What You Got (Till It's Gone) — *Once Upon A...*
 - **Jay-Z, Amil, Ja-Rule** — Can I Get A — *Vol. 2 Hard Knock Life*
@@ -348,7 +397,7 @@
 - **Will Smith** — Just The Two Of Us — *Big Willie Style*
 - **Will Smith** — Miami — *Big Willie Style*
 
-## 1998 (26 songs)
+## 1998 (27 songs)
 
 - **** — Somewhere Over The Rainbow — *Meet Joe Black*
 - **2Pac** — California Love — *2Pac Greatest Hits*
@@ -366,8 +415,10 @@
 - **DMX** — We Right Here Dirty.mp3
 - **Dru Hill Feat Redman** — How Deep Is Your Love — *Enter The Dru*
 - **Ice Cube and DMX** — We Be Clubbin
+- **Jay-Z feat. Jermaine Dupri** — Money Ain't A Thang — *Vol. 2.. Hard Knock Life*
 - **Juvenile** — Back That Azz Up — *400 Degreez*
 - **Kid Rock** — Only God Knows Why — *Devil Without A Cause*
+- **Orgy** — Blue Monday — *New Title (226)*
 - **Korn** — Get Up! (feat. Skrillex) — *Get Up! (feat. Skrillex) - Single*
 - **Korn** — Get Up! (feat. Skrillex) — *Get Up! (feat. Skrillex) - Single*
 - **Metallica** — Whiskey In The Jar — *Garage Inc. [Disc 1]*
@@ -377,11 +428,15 @@
 - **Rob Zombie** — Dragula
 - **The Offspring** — The Kids Aren't Alright
 
-## 1999 (46 songs)
+## 1999 (48 songs)
 
 - **3 Doors Down** — Kryptonite — *The Better Life*
 - **Bloodhound Gang** — Bad Touch — *Hooray for Boobies*
 - **Crazy Town** — Butterfly — *The Gift Of Game*
+- **Dru Hill & Ja Rule** — You Are Everything — *Def Jam 25, Vol. 12 - This Is the Remix*
+- **Dru Hill & Ja Rule** — You Are Everything — *Def Jam 25, Vol. 12 - This Is the Remix*
+- **DMX** — I Can Feel it Coming in the Air Tonight — *Untitled - 11-14-99 (1)*
+- **DMX Feat. Dyme** — Good Girls, Bad Guys — *...And Then There Was X*
 - **DMX** — Alot To Learn (Skit) — *...And Then There Was X*
 - **DMX** — Angel — *...And Then There Was X*
 - **DMX** — Comin' For Ya — *...And Then There Was X*
@@ -426,13 +481,20 @@
 - **Will Smith** — Wild Wild West — *Willennium*
 - **Will Smith** — Will 2K — *Willennium*
 
-## 2000 (69 songs)
+## 2000 (71 songs)
 
 - **** — How Many Licks — *The Notorious Kim*
 - **504 Boyz** — Wobble Wobble
 - **Big Tymers** — Get Your Roll On — *I Got That Work*
+- **BT** — Never Gonna Come Back Down — *Movement in Still Life (Nettwerk)*
+- **Jay Z** — I Just Wanna Love U (Give It T — *I Just Wanna Love U (Vinyl Sin*
+- **Jay Z** — I Just Wanna Love U (Give It T — *I Just Wanna Love U (Vinyl Sin*
+- **DMX feat. Funk Master Flex** — Do You! — *DJ CLue - N.C. 2000 - Let The*
 - **Cypress Hill** — (Rock) Superstar (Explicit LP Version) — *Skull & Bones*
 - **Cypress Hill** — Rap SuperStar — *Skull & Bones*
+- **Nas ft. Braveheartz** — Oochie Wally (rmx) — *DJ Clue-Hev. E. Components Par*
+- **Nelly & The Teamsters** — Never Let 'Em C U Sweat — *Country Grammar*
+- **Mos Def and Pharoahe Monch (ft** — Oh No — *Lyricist Lounge Vol 2 (RETAIL)*
 - **Disturbed** — Inside the Fire
 - **Disturbed** — Stupify — *The Sickness*
 - **Eminem** — Amityville — *The Marshall Mathers LP*
@@ -498,7 +560,7 @@
 - **Three Six Mafia** — Stay Fly
 - **Trick Daddy** — Nann Nigga (Extended Version) — *Nann CD MAXI*
 
-## 2001 (52 songs)
+## 2001 (57 songs)
 
 - **** — Anduril — *Lord of the Rings*
 - **** — Two Towers Trailer — *Lord of the Rings*
@@ -506,8 +568,20 @@
 - **Adema** — Giving In — *Adema*
 - **Adema (Adema)** — The Way You Like.mp3
 - **Afroman** — Because I Got High — *The Good Times*
+- **Baha Men** — Rat Race — *Rat Race*
+- **Better Than Ezra** — I Do — *Rat Race*
+- **Eric Serman ft. Marvin Gay** — Music — *Untitled - 06-05-01*
+- **Ja Rule Ft Vita And 01** — Furious — *The Fast And The Furious -Ost*
+- **Jessica Simpson feat Lil Bow W** — Irresistable(rmx) — *DJ Envy-Envys Angels 3*
+- **Mary J Blige ft Jadakiss  Fabo** — Family Affair(rmx) — *Streetsweepers Presents Ruff R*
+- **Mr.Cheeks f/ Missy and Puffy** — Lights, Camera, Action Remix — *Mick Boogie Vol. 4: Ice Cream*
+- **Nate Dogg f/ Fabolous** — I Got Love (remix) — *2001 Blazin Hip-Hop And R & B vol 21*
+- **Outkast** — The Whole World — *The Whole World(Promo CDS)*
+- **Petey Pablo** — Raise Up (remix) — *Raise Up(Real Cd Single)*
 - **Alice In Chains** — Man in the box — *Alice In Chains: Greatest Hits*
 - **Alien Antfarm** — Smooth Criminal — *Anthology*
+- **D12 & Dina Rae** — Pimp Like Me — *Devil's Night*
+- **DMX** — Aint No Sunshine — *DJ Envy - MVP (All-American)*
 - **Billy Idol** — Rebel Yell — *Greatest Hits*
 - **Cake** — I Will Survive — *Comfort Eagle*
 - **Cake** — Short Skirt/Long Jacket — *Comfort Eagle*
@@ -553,10 +627,14 @@
 - **Rustic Overtones** — C'Mon — *Viva Nueva*
 - **Tenacious D** — Tribute — *Tenacious D*
 
-## 2002 (82 songs)
+## 2002 (84 songs)
 
+- **R. Kelly And Jay-Z** — Take You Home With Me — *The Best Of Both Worlds (Retai*
+- **ali featuring st. lunatics** — breathe in, breathe out — *Bad Company OST*
+- **joseph arthur** — honey & the moon — *American Pie 3-The Wedding-UK_*
 - **2Pac** — Still Ballin' (Nitty Remix) — *Better Dayz*
 - **30 Seconds To Mars** — Capricorn — *30 Seconds To Mars*
+- **Nelly** — Come Over — *???? - - - [:h0odLuMz  Ish:]*
 - **Avant** — Making Good Love
 - **Breaking Benjamin** — So Cold — *Saturate*
 - **Camron** — Welcome To New York City ft Ja — *Come Home With Me*
@@ -638,7 +716,7 @@
 - **The Roots** — The Seed (2.0) (feat. Cody Chestnutt) — *Phrenology (Explicit Version)*
 - **Trick Daddy f/ Lil John & Twista** — Lets Go — *Album*
 
-## 2003 (48 songs)
+## 2003 (50 songs)
 
 - **50 Cent** — 21 Questions (feat. Nate Dogg) — *Get Rich or Die Tryin'*
 - **50 Cent** — Amusement Park — *Get Rich or Die Tryin'*
@@ -649,6 +727,7 @@
 - **50 Cent** — In Da Club — *Get Rich or Die Tryin'*
 - **50 Cent** — Patiently Waiting (feat. Eminem) — *Get Rich or Die Tryin'*
 - **50 Cent Eminem G-Unit** — Bump Heads-easymp3s — *New York City Edition*
+- **Marylin Manson** — This Is The New Shit -21st — *Matrix Reloaded @ 21st Century*
 - **AFI** — Miss Murder
 - **AFI** — The Leaving Song Part II — *Sing The Sorrow*
 - **Alan Jackson** — It's Five O' Clock Somewhere (Alan Jackson and Jimmy Buffett) — *Greatest Hits, Vol. 2*
@@ -656,6 +735,7 @@
 - **Blink 182** — Adam's Song.mp3 — *Blink 182*
 - **Blink 182** — I Miss You — *Blink 182*
 - **Blink 182** — So Sorry, It's Over.mp3 — *Blink 182*
+- **Bone Crusher ft. T.I. & Killer Mike** — Never Scared — *In Tha Streets*
 - **Bubba Sparxxx** — Deliverance — *Deliverance*
 - **Dave Matthews Band** — Grave Digger — *Some Devil*
 - **DMX & Swizz Beatz** — Get It On the Floor — *Grand Champ*
@@ -689,15 +769,18 @@
 - **Ying Yang Twins** — Whats Happnin! Feat. Trick Dad — *Me And My Brother*
 - **~Soundtrack** — Into the West — *Lord of the Rings: Return of the King*
 
-## 2004 (24 songs)
+## 2004 (27 songs)
 
+- **Usher Feat. Lil' Jon and Ludac** — Yeah — *Yeah (Promo CDS)*
 - **** — Jay Z and Linkin Park - 99 Steps Closer — *Jay-Z and Linkin Park - Collision Course*
 - **50 Cent Feat. Mobb Deep** — Outta Control
+- **Chingy** — One Call Away — *DISTURBING THA PEACE PRESENTS*
 - **Crossfade** — Colors
 - **D12** — How Come — *D12 World*
 - **D12** — My Band — *D12 World*
 - **Daddy Yankee** — Gasolina
 - **Eminem** — 911 — *Encore (Deluxe Version)*
+- **Green Day** — Boulevard of Broken Dreams — *Boulevard of Broken Dreams - Single*
 - **Eminem** — Encore / Curtains Down — *Encore (Deluxe Version)*
 - **Eminem** — Fack — *Encore (Deluxe Version)*
 - **Eminem** — Mosh (Produced By Dr. Dre & Mark Batson) — *Encore (Deluxe Version)*
@@ -716,8 +799,9 @@
 - **ZZ Top** — Sharp Dressed Man — *Rancho Texicano*
 - **ZZ Top** — Tube Snake Boogie — *Rancho Texicano*
 
-## 2005 (46 songs)
+## 2005 (48 songs)
 
+- **UNH Pimpin** — in the mub
 - **50 Cent, Mobb Deep & Nate Dogg** — Have a Party — *Get Rich or Die Tryin' (Music from and Inspired By the Motion Picture)*
 - **Avenged Sevenfold** — Bat Country — *City of Evil*
 - **B-Legit, Harm & Keak da Sneak** — Get High — *Block Movement*
@@ -765,7 +849,7 @@
 - **Tupac** — All About U.mp3 — *Live at the House of Blues*
 - **Wayne & Garth** — Wayne's World Theme — *Wayne's World*
 
-## 2006 (43 songs)
+## 2006 (45 songs)
 
 - **AFI** — Miss Murder — *DECEMBERUNDERGROUND*
 - **Akon featuring Eminem** — Smack That
@@ -811,7 +895,7 @@
 - **U2** — New Year's Day — *U218 Singles (Deluxe Version)*
 - **U2** — New Year's Day — *U218 Singles (Deluxe Version)*
 
-## 2007 (54 songs)
+## 2007 (58 songs)
 
 - **3OH!3** — Don't Dance — *3OH!3*
 - **50 Cent** — Straight to the Bank — *Straight to the Bank - Single*
@@ -827,6 +911,8 @@
 - **Framing Hanley** — Hear Me Now (Acoustic Version) — *The Moment*
 - **Framing Hanley** — Lollipop (Bonus Track) — *The Moment*
 - **Framing Hanley** — Lollipop (Bonus Track) — *The Moment*
+- **DJ Felli Fel** — Get Buck In Here — *Get Buck In Here (feat. Akon, Lil Jon, Ludacris & Diddy) - Single*
+- **Michael Bublé** — Everything — *Call Me Irresponsible (Bonus Track Version)*
 - **Ill Nino** — What Comes Around — *Revolution Revolucion*
 - **Kanye West** — Heartless — *808s & Heartbreak (Bonus Video Version)*
 - **Kanye West** — Stronger
@@ -868,7 +954,7 @@
 - **Sixx:A.M.** — Life Is Beautiful — *The Heroin Diaries Soundtrack*
 - **Timbaland** — The Way I are
 
-## 2008 (80 songs)
+## 2008 (82 songs)
 
 - **3OH!3** — CHOKECHAIN — *WANT*
 - **3OH!3** — COLORADOSUNRISE — *WANT*
@@ -880,6 +966,7 @@
 - **3OH!3** — PHOTOFINNISH — *WANT*
 - **3OH!3** — PUNKB*TCH — *WANT*
 - **3OH!3** — RICHMAN — *WANT*
+- **Kid Cudi** — Day 'n' Nite (Crookers Remix) — *Day 'n' Nite (Crookers Remix) - Single*
 - **3OH!3** — STARSTRUKK — *WANT*
 - **3OH!3** — STILLAROUND — *WANT*
 - **3OH!3** — TAPP — *WANT*
@@ -951,8 +1038,14 @@
 - **Zac Brown Band** — Whatever It Is — *The Foundation*
 - **Zac Brown Band** — Where The Boat Leaves From — *The Foundation*
 
-## 2009 (65 songs)
+## 2009 (69 songs)
 
+- **Pitbull** — I Know You Want Me (Calle Ocho) [More English Extended Mix] — *I Know You Want Me (Calle Ocho) - EP*
+- **Pitbull** — I Know You Want Me (Calle Ocho) [More English Extended Mix] — *I Know You Want Me (Calle Ocho) - EP*
+- **Pitbull** — Shut It Down (feat. Akon) — *Rebelution (Bonus Track Version)*
+- **The Fray** — Heartless (Swinghouse Session) — *Heartless (Swinghouse Session) - Single*
+- **The Fray** — Heartless (Swinghouse Session) — *Heartless (Swinghouse Session) - Single*
+- **50 Cent Feat. Ne-Yo** — Baby By Me — *Before I Self Destruct*
 - **50 Cent** — Crime Wave — *Before I Self Destruct*
 - **50 Cent** — Death To My Enemies — *Before I Self Destruct*
 - **50 Cent** — Do You Think About Me — *Before I Self Destruct*
@@ -973,7 +1066,10 @@
 - **Black Eyed Peas** — Meet Me Halfway — *The E.N.D. (The Energy Never Dies)*
 - **Black Eyed Peas** — Rock That Body — *The E.N.D. (The Energy Never Dies)*
 - **Curtis Stigers & The Forest Rangers** — John the Revelator — *Sons of Anarchy: North Country - EP*
+- **Curtis Stigers & The Forest Rangers** — John the Revelator — *Sons of Anarchy: North Country - EP*
 - **Eminem** — 3 A.M. — *Relapse*
+- **Hollywood Undead** — Dove and Grenade — *Desperate Measures: Audio / Video (Deluxe Version)*
+- **Hollywood Undead** — El Urgencia — *Desperate Measures: Audio / Video (Deluxe Version)*
 - **Eminem** — Bagpipes From Baghdad — *Relapse*
 - **Eminem** — Beautiful — *Relapse*
 - **Eminem** — Buffalo Bill — *Relapse: Refill*
@@ -1019,7 +1115,7 @@
 - **Three Days Grace** — Break — *Life Starts Now*
 - **Young Money** — Steady Mobbin — *We Are Young Money (Parental Advisory)*
 
-## 2010 (73 songs)
+## 2010 (74 songs)
 
 - **** — I Don't Care (Feat. Brad Paisley) — *Charleston, SC 1966*
 - **Affiance** — Breaking the Habit — *Breaking the Habit - Single*
@@ -1027,6 +1123,8 @@
 - **Black Eyed Peas** — Boom Boom Pow — *The Beginning*
 - **Dr. Dre** — I Need A Doctor (Explicit Version) — *I Need A Doctor (Main)*
 - **Dr. Dre** — I Need A Doctor (Explicit Version) — *I Need A Doctor (Main)*
+- **Dr. Dre** — Kush (feat. Snoop Dogg & Akon) — *Kush (feat. Snoop Dogg & Akon) - Single*
+- **Dr. Dre** — Kush (feat. Snoop Dogg & Akon) — *Kush (feat. Snoop Dogg & Akon) - Single*
 - **Eminem** — 25 To Life — *Recovery*
 - **Eminem** — Almost Famous — *Recovery*
 - **Eminem** — Cinderella Man — *Recovery*
@@ -1042,6 +1140,8 @@
 - **Eminem** — You're Never Over — *Recovery*
 - **Eminem Feat. Kobe** — Talkin' 2 Myself — *Recovery*
 - **Eminem Feat. Lil Wayne** — No Love — *Recovery*
+- **Middle Class Rut** — New Low — *No Name No Color (Deluxe Edition)*
+- **Middle Class Rut** — New Low — *No Name No Color (Deluxe Edition)*
 - **Eminem Feat. P!nk** — Won't Back Down — *Recovery*
 - **Eminem Feat. Rihanna** — Love The Way You Lie — *Recovery*
 - **Flobots** — HandleBars
@@ -1095,7 +1195,7 @@
 - **Yelawolf** — I Just Wanna Party (Explicit) (feat. Gucci Mane) — *I Just Wanna Party*
 - **Zac Brown Band** — Colder Weather — *You Get What You Give*
 
-## 2011 (40 songs)
+## 2011 (42 songs)
 
 - **Aaron Lewis&Fred Durst** — Outside
 - **Alvin & The Chipmunks** — The Christmas Song
@@ -1112,10 +1212,12 @@
 - **Bad Meets Evil** — Living Proof — *Hell: The Sequel (Deluxe Edition)*
 - **Bad Meets Evil** — Living Proof — *Hell: The Sequel (Deluxe Edition)*
 - **Bad Meets Evil** — Loud Noises (feat. Slaughterhouse) — *Hell: The Sequel (Deluxe Edition)*
+- **Meek Mill** — Ima Boss (Remix) [feat. T.I., Birdman, Lil' Wayne, DJ Khaled, Rick Ross & Swizz Beatz] — *Ima Boss (Remix) (feat. T.I., Birdman, Lil' Wayne, DJ Khaled, Rick Ross & Swizz Beatz)*
 - **Bad Meets Evil** — Loud Noises (feat. Slaughterhouse) — *Hell: The Sequel (Deluxe Edition)*
 - **Bad Meets Evil** — Take from Me — *Hell: The Sequel (Deluxe Edition)*
 - **Bad Meets Evil** — The Reunion (Explicit) — *Hell: The Sequel (Deluxe Version)*
 - **Bad Meets Evil** — Welcome 2 Hell — *Hell: The Sequel (Deluxe Edition)*
+- **Benny Benassi** — Cinema (Skrillex Remix) — *Cinema (Remixes) [feat. Gary Go], Pt. 2 - EP*
 - **Busta Rhymes** — Why Stop Now (featuring Chris Brown) [Explicit] — *Why Stop Now (featuring Chris Brown) [Explicit]*
 - **Chris Brown** — Look At Me Now (Explicit Version) (feat. Lil' Wayne & Busta Rhymes) — *Look At Me Now*
 - **DJ Khaled** — I'm So Hood (feat. T-Pain, Trick Daddy, Rick Ross, Plies) — *I'm So Hood - Single*
@@ -1138,8 +1240,10 @@
 - **The Black Keys** — Lonely Boy — *El Camino*
 - **Wiz Khalifa** — Black And Yellow — *Rolling Papers*
 
-## 2012 (74 songs)
+## 2012 (76 songs)
 
+- **The Weeknd** — Wicked Games — *Southpaw (Music From And Inspired By The Motion Picture)*
+- **Ameritz - Tribute** — Grease — *Grease - A Tribute to Frankie Valli*
 - **B.o.B** — Out Of My Mind (feat. Nicki Minaj) — *Strange Clouds*
 - **B.o.B** — Ray Bands — *Strange Clouds*
 - **B.o.B** — Strange Clouds (feat. Lil Wayne) — *Strange Clouds*
@@ -1215,18 +1319,20 @@
 - **Zac Brown Band** — Goodbye In Her Eyes — *Uncaged*
 - **Zac Brown Band** — Sweet Annie — *Uncaged*
 
-## 2013 (48 songs)
+## 2013 (49 songs)
 
 - **2 Chainz; Wiz Khalifa** — We Own It (Fast & Furious) — *Fast & Furious 6*
 - **3OH!3** — BLACK HOLE — *OMENS*
 - **3OH!3** — EYES CLOSED — *OMENS*
 - **3OH!3** — YOU'RE GONNA LOVE THIS — *OMENS*
+- **LINKIN PARK x STEVE AOKI** — A LIGHT THAT NEVER COMES — *Recharged*
 - **A$AP Rocky** — Wild for the Night (feat. Skrillex & Birdy Nam Nam) — *LONG.LIVE.A$AP (Deluxe Version)*
 - **Afroman** — Colt 45 — *title*
 - **Bill Withers** — Better off Dead — *The Essential Bill Withers*
 - **Bill Withers** — The Same Love That Made Me Laugh — *The Essential Bill Withers*
 - **Bill Withers** — Use Me — *The Essential Bill Withers*
 - **Chris Brown feat. Lil Wayne & Tyga** — Loyal — *Loyal (Tyga Version)*
+- **Dreamshade** — Lost in the Echo — *Lost in the Echo - Single*
 - **Drake** — Started From The Bottom — *Nothing Was The Same (Deluxe)*
 - **Drop Kick Murphy's** — Shipping Up to Boston
 - **Dropkick Murphys** — State of Massachusettes
@@ -1274,6 +1380,7 @@
 - **G-Unit** — Changes — *The Beauty Of Independence*
 - **G-Unit** — Dead A Pussy Nigga — *The Beauty Of Independence*
 - **G-Unit** — Watch Me — *The Beauty Of Independence*
+- **Iamcompton** — Turn It Up (feat. Rich Homie Quan) — *Turn It Up (feat. Rich Homie Quan)*
 - **ILoveMakonnen** — Tuesday (feat. Drake) — *Tuesday*
 - **Jeezy** — Holy Ghost — *Seen It All: The Autobiography (Deluxe)*
 - **Jeremih** — Don't Tell 'Em — *Don't Tell 'Em*
@@ -1310,10 +1417,17 @@
 - **Wiz Khalifa** — So High (feat. Ghost Loft) — *Blacc Hollywood (Deluxe)*
 - **YG** — Who Do You Love? — *My Krazy Life (Explicit Version)*
 
-## 2015 (68 songs)
+## 2015 (74 songs)
 
+- **Warren G** — And You Know That (feat. Ty Dolla $ign) — *And You Know That (feat. Ty Dolla $ign) - Single*
+- **PRhyme Feat. Logic** — Mode — *Southpaw (Music From And Inspired By The Motion Picture)*
+- **Rob Bailey & The Hustle Standard** — Beast (Southpaw Remix) [feat. Busta Rhymes, KXNG Crooked & Tech N9ne] — *Southpaw (Music from and Inspired By the Motion Picture)*
 - **50 Cent** — Drama Never Ends — *Southpaw (Music From And Inspired By The Motion Picture)*
+- **Action Bronson & Joey Bada$$ Feat. Rico Love** — What About The Rest Of Us — *Southpaw (Music From And Inspired By The Motion Picture)*
 - **Action Bronson** — Easy Rider — *Easy Rider*
+- **Bad Meets Evil** — All I Think About — *Southpaw (Music From And Inspired By The Motion Picture)*
+- **Bad Meets Evil** — Raw — *Southpaw (Music From And Inspired By The Motion Picture)*
+- **Denaun** — This Corner — *Southpaw (Music From And Inspired By The Motion Picture)*
 - **Big Sean (feat. E-40)** — I Don't Fuck With You — *I Don't Fuck With You*
 - **Disturbed** — The Sound Of Silence — *Immortalized*
 - **Domino** — This Business Of Love — *The Mask Soundtrack*
@@ -1381,8 +1495,9 @@
 - **Yelawolf** — Till It's Gone — *Love Story*
 - **Zac Brown Band** — Junkyard — *JEKYLL + HYDE*
 
-## 2016 (19 songs)
+## 2016 (21 songs)
 
+- **Tech N9ne** — Erbody But Me (feat. Bizzy & Krizz Kaliko) — *The Storm*
 - **6LACK** — Free — *FREE 6LACK*
 - **6LACK** — Luving U — *FREE 6LACK*
 - **6LACK** — PRBLMS — *FREE 6LACK*
@@ -1403,11 +1518,15 @@
 - **The Weeknd** — Party Monster — *Starboy*
 - **The Weeknd** — Starboy (feat. Daft Punk) — *Starboy*
 
-## 2017 (25 songs)
+## 2017 (26 songs)
 
+- **Salif Keita** — Tomorrow — *Tomorrow*
 - **6ix9ine** — Kooda — *Kooda - Single*
 - **Eminem** — River (feat. Ed Sheeran) — *Revival*
+- **Fat Joe** — So Excited (feat. Dre) — *So Excited (feat. Dre)*
+- **Joyner Lucas** — Duck Duck Goose — *Duck Duck Goose - Single*
 - **French Montana** — Unforgettable (feat. Swae Lee) — *Jungle Rules*
+- **Graham Blvd** — Southern Nights (From "Guardians of the Galaxy") — *Marvelous Collection*
 - **Hollywood Undead** — Bad Moon — *Five*
 - **Hollywood Undead** — Bang Bang — *Five*
 - **Hollywood Undead** — Black Cadillac (feat. B-Real) — *Five*
@@ -1416,6 +1535,7 @@
 - **Hollywood Undead** — Cashed Out — *Five*
 - **Hollywood Undead** — Ghost Beach — *Five*
 - **Hollywood Undead** — Nobody's Watching — *Five*
+- **Jok1 Le Chef** — Bank Account (Remix) — *Bank Account (Remix) - Single*
 - **Hollywood Undead** — Pray (put em in the dirt) — *Five*
 - **Hollywood Undead** — Renegade — *Five*
 - **Hollywood Undead** — Riot — *Five*
@@ -1431,17 +1551,23 @@
 - **Vince Staples** — Big Fish — *Big Fish Theory*
 - **Young Scooter** — Jugg King — *Jugg King*
 
-## 2018 (60 songs)
+## 2018 (63 songs)
 
+- **The Veer Union & Crispin Earl** — I Will Make It Out (Acoustic) — *I Will Make It Out - EP*
+- **Tommee Profitt** — In the End (feat. Fleurie & Jung Youth) — *In the End - Single*
+- **Sylar** — All or Nothing — *Season*
 - **Bach** — Bach - Air on the G String (From Orchestral Suite No. 3 in D Major) BWV 1068 - Hamburg Bach Orchestra, Conductor Robert Stehli — *The Best of Bach II*
 - **Blackway & Black Caviar** — What's Up Danger — *Spider-Man: Into the Spider-Verse (Soundtrack From & Inspired by the Motion Picture)*
 - **Drake** — Money In The Grave (feat. Rick Ross) — *The Best In The World Pack - Single*
 - **Eminem** — Em Calls Paul (Skit) — *Kamikaze*
+- **Paul Rosenberg** — Paul (Skit) — *Kamikaze*
 - **Eminem** — Fall — *Kamikaze*
 - **Eminem** — Good Guy (feat. Jessie Reyez) — *Kamikaze*
 - **Eminem** — Greatest — *Kamikaze*
 - **Eminem** — Kamikaze — *Kamikaze*
 - **Eminem** — Lucky You (feat. Joyner Lucas) — *Kamikaze*
+- **Joyner Lucas & Chris Brown** — I Don't Die — *I Don't Die - Single*
+- **Joyner Lucas & Chris Brown** — Stranger Things — *Stranger Things - Single*
 - **Eminem** — Nice Guy — *Kamikaze*
 - **Eminem** — Normal — *Kamikaze*
 - **Eminem** — Not Alike (feat. Royce Da 5'9) — *Kamikaze*
@@ -1511,15 +1637,18 @@
 - **Post Malone** — Take What You Want (feat. Ozzy Osbourne & Travis Scott) — *Hollywood's Bleeding*
 - **SZA** — Power is Power — *Power is Power*
 - **Yelawolf** — You and Me — *Ghetto Cowboy*
+- **Mike Shinoda** — Fine — *fine - Single*
 
-## 2020 (59 songs)
+## 2020 (61 songs)
 
 - **6ix9ine** — GOOBA — *TattleTales*
 - **6ix9ine & Nicki Minaj** — TROLLZ — *TattleTales*
 - **Baha Men** — Rat Race (Choir Version) — *Rat Race*
 - **Baha Men** — Who Let The Dogs Out — *Rat Race*
 - **Big Sean** — Wolves (feat. Post Malone) — *Detroit 2*
+- **Miley Cyrus** — Edge of Midnight (Midnight Sky Remix) [feat. Stevie Nicks] — *Plastic Hearts (Apple Music Backyard Sessions Edition)*
 - **Boondock Saints Soundtrack** — Theme Song
+- **DaBaby** — ROCKSTAR (feat. Roddy Ricch) [BLM REMIX] — *ROCKSTAR (feat. Roddy Ricch) [BLM REMIX] - Single*
 - **Dua Lipa** — Levitating (feat. DaBaby) — *Levitating (feat. DaBaby) - Single*
 - **Eminem** — Alfred (Interlude) — *Music To Be Murdered By*
 - **Eminem** — Alfred (Outro) — *Music To Be Murdered By*
@@ -1574,7 +1703,7 @@
 - **Travis Scott** — THE PLAN — *TENET (Original Motion Picture Soundtrack)*
 - **Tribal Ink** — To My Face — *Surrounded By Freaks*
 
-## 2021 (19 songs)
+## 2021 (20 songs)
 
 - **42 Dugg** — Maybach (feat. Future) — *Free Dem Boyz*
 - **42 Dugg & Roddy Ricch** — 4 Da Gang — *Free Dem Boyz*
@@ -1592,12 +1721,14 @@
 - **Movie Themes** — Lord of the Rings
 - **STARSET** — THE BREACH — *HORIZONS*
 - **Vanessa Williams** — You Would Be My Baby — *The Mask Soundtrack*
+- **Joyner Lucas & J. Cole** — Your Heart — *Your Heart - Single*
 - **Wage War** — Circle The Drain — *Manic*
 - **Xscape** — Who's That Man — *The Mask Soundtrack*
 - **Yelawolf** — Dope — *Mud Mouth*
 
-## 2022 (21 songs)
+## 2022 (22 songs)
 
+- **Wage War** — Godspeed (Stripped) — *Godspeed (Stripped) - Single*
 - **A Day to Remember** — Miracle — *Miracle - Single*
 - **Brantley Gilbert** — Bottoms Up — *Bottoms Up*
 - **Falling In Reverse** — Popular Monster — *Popular Monster - Single*
@@ -1623,6 +1754,7 @@
 ## 2023 (44 songs)
 
 - **** — Home Alone - Main Theme.mp3 — *Home Alone*
+- **Lyrical Lemonade, Juice WRLD & Cordae** — Doomsday — *Doomsday - Single*
 - **Aerosmith** — Angel — *Aerosmith*
 - **Aerosmith** — Dream On — *Aerosmith*
 - **Akon** — I wanna love you
@@ -1648,6 +1780,7 @@
 - **Lynyrd Skynyrd** — Freebird.mp3
 - **Lynyrd Skynyrd** — Tuesday's Gone
 - **Maino** — K.O.B Intro — *K.O.B Intro - Single*
+- **Don Toliver, 21 Savage & 2 Chainz** — Givin' Up (Not The One) — *METRO BOOMIN PRESENTS SPIDER-MAN: ACROSS THE SPIDER-VERSE (SOUNDTRACK FROM AND INSPIRED BY THE MOTION PICTURE)*
 - **Metro Boomin, A$AP Rocky & Roisee** — Am I Dreaming — *METRO BOOMIN PRESENTS SPIDER-MAN: ACROSS THE SPIDER-VERSE (SOUNDTRACK FROM AND INSPIRED BY THE MOTION PICTURE)*
 - **Metro Boomin, Future & Lil Uzi Vert** — All The Way Live (Spider-Man: Across the Spider-Verse) — *METRO BOOMIN PRESENTS SPIDER-MAN: ACROSS THE SPIDER-VERSE (SOUNDTRACK FROM AND INSPIRED BY THE MOTION PICTURE)*
 - **Metro Boomin, Swae Lee, Lil Wayne & Offset** — Annihilate (Spider-Man: Across the Spider-Verse) — *METRO BOOMIN PRESENTS SPIDER-MAN: ACROSS THE SPIDER-VERSE (SOUNDTRACK FROM AND INSPIRED BY THE MOTION PICTURE)*
@@ -1667,126 +1800,5 @@
 - **Tim Mcgraw** — Don't Take the Girl
 - **Unknown** — Batman - Movie Theme
 
-## Unknown Year (121 songs)
+## Unknown Year (0 songs)
 
-- **** — Movie Themes - Predator.mp3
-- **** — Movie Themes - Rocky Theme Song.mp3
-- **** — Robin Hood Prince Of Thieves Theme
-- **** — Superman
-- **50 Cent Feat. Ne-Yo** — Baby By Me — *Before I Self Destruct*
-- **Action Bronson & Joey Bada$$ Feat. Rico Love** — What About The Rest Of Us — *Southpaw (Music From And Inspired By The Motion Picture)*
-- **Ahmad, Ras Kass & Saafir** — Come Widdit — *All New Songs From The Motion Picture: Street Fighter*
-- **Al Wilson** — The Snake — *Halloween Party: 16 Scary Songs*
-- **ali featuring st. lunatics** — breathe in, breathe out — *Bad Company OST*
-- **Ameritz - Tribute** — Grease — *Grease - A Tribute to Frankie Valli*
-- **Angélique Kidjo** — Worth Fighting For — *All New Songs From The Motion Picture: Street Fighter*
-- **Anotha Level** — Rap Commando — *All New Songs From The Motion Picture: Street Fighter*
-- **Bad Meets Evil** — All I Think About — *Southpaw (Music From And Inspired By The Motion Picture)*
-- **Bad Meets Evil** — Raw — *Southpaw (Music From And Inspired By The Motion Picture)*
-- **Baha Men** — Rat Race — *Rat Race*
-- **Benny Benassi** — Cinema (Skrillex Remix) — *Cinema (Remixes) [feat. Gary Go], Pt. 2 - EP*
-- **Better Than Ezra** — I Do — *Rat Race*
-- **Bone Crusher ft. T.I. & Killer Mike** — Never Scared — *In Tha Streets*
-- **BT** — Never Gonna Come Back Down — *Movement in Still Life (Nettwerk)*
-- **CHAGE and ASKA** — Something There — *All New Songs From The Motion Picture: Street Fighter*
-- **Chingy** — One Call Away — *DISTURBING THA PEACE PRESENTS*
-- **Chuck D Introducing The Wreck League** — Rumbo N Da Jungo — *All New Songs From The Motion Picture: Street Fighter*
-- **Craig Mack** — Do You Have What It Takes — *All New Songs From The Motion Picture: Street Fighter*
-- **Curtis Stigers & The Forest Rangers** — John the Revelator — *Sons of Anarchy: North Country - EP*
-- **D12 & Dina Rae** — Pimp Like Me — *Devil's Night*
-- **DaBaby** — ROCKSTAR (feat. Roddy Ricch) [BLM REMIX] — *ROCKSTAR (feat. Roddy Ricch) [BLM REMIX] - Single*
-- **Denaun** — This Corner — *Southpaw (Music From And Inspired By The Motion Picture)*
-- **DJ Felli Fel** — Get Buck In Here — *Get Buck In Here (feat. Akon, Lil Jon, Ludacris & Diddy) - Single*
-- **DMX** — Aint No Sunshine — *DJ Envy - MVP (All-American)*
-- **DMX** — I Can Feel it Coming in the Air Tonight — *Untitled - 11-14-99 (1)*
-- **DMX Feat. Dyme** — Good Girls, Bad Guys — *...And Then There Was X*
-- **DMX feat. Funk Master Flex** — Do You! — *DJ CLue - N.C. 2000 - Let The*
-- **Don Toliver, 21 Savage & 2 Chainz** — Givin' Up (Not The One) — *METRO BOOMIN PRESENTS SPIDER-MAN: ACROSS THE SPIDER-VERSE (SOUNDTRACK FROM AND INSPIRED BY THE MOTION PICTURE)*
-- **Dr. Dre** — Kush (feat. Snoop Dogg & Akon) — *Kush (feat. Snoop Dogg & Akon) - Single*
-- **Dr. Dre** — Kush (feat. Snoop Dogg & Akon) — *Kush (feat. Snoop Dogg & Akon) - Single*
-- **Dr. Dre Feat. Kevin Lewis, Jewell & Rage** — The Doctor's Office — *The Chronic*
-- **Dr. Dre Feat. RBX & Colin Wolfe** — High Powered — *The Chronic*
-- **Dr. Dre Feat. Snoop Dogg & Colin Wolfe** — Fuck Wit Dre Day (And Everybody's Celebratin') — *The Chronic*
-- **Dr. Dre Feat. Snoop Dogg & Colin Wolfe** — The Chronic (Intro) — *The Chronic*
-- **Dr. Dre Feat. That Nigga Daz, Snoop Dogg, Colin Wolfe & Nate Dogg** — Deez Nuuuts — *The Chronic*
-- **Dreamshade** — Lost in the Echo — *Lost in the Echo - Single*
-- **Dru Hill & Ja Rule** — You Are Everything — *Def Jam 25, Vol. 12 - This Is the Remix*
-- **Dru Hill & Ja Rule** — You Are Everything — *Def Jam 25, Vol. 12 - This Is the Remix*
-- **E. Power Biggs** — Fugue in G Minor, BWV 578 — *Bach: Greatest Hits*
-- **Eric Serman ft. Marvin Gay** — Music — *Untitled - 06-05-01*
-- **Fat Joe** — So Excited (feat. Dre) — *So Excited (feat. Dre)*
-- **Fritz Reiner** — Also sprach Zarathustra - excerpt (Richard Strauss) — *Classics at the Movies*
-- **Graham Blvd** — Southern Nights (From "Guardians of the Galaxy") — *Marvelous Collection*
-- **Green Day** — Boulevard of Broken Dreams — *Boulevard of Broken Dreams - Single*
-- **Hollywood Undead** — Dove and Grenade — *Desperate Measures: Audio / Video (Deluxe Version)*
-- **Hollywood Undead** — El Urgencia — *Desperate Measures: Audio / Video (Deluxe Version)*
-- **Hot Chocolate** — You Sexy Thing — *Rat Race*
-- **Iamcompton** — Turn It Up (feat. Rich Homie Quan) — *Turn It Up (feat. Rich Homie Quan)*
-- **Ice Cube** — Street Fighter — *All New Songs From The Motion Picture: Street Fighter*
-- **IRC channel #MP3_Collective** — This QUALITY MP3 is from the — *on the Undernet Server...*
-- **Ja Rule Ft Vita And 01** — Furious — *The Fast And The Furious -Ost*
-- **Jay Z** — I Just Wanna Love U (Give It T — *I Just Wanna Love U (Vinyl Sin*
-- **Jay-Z -f. Jermaine Dupri** — Money Ain't A Thang — *Vol. 2.. Hard Knock Life*
-- **Jessica Simpson feat Lil Bow W** — Irresistable(rmx) — *DJ Envy-Envys Angels 3*
-- **Jok1 Le Chef** — Bank Account (Remix) — *Bank Account (Remix) - Single*
-- **joseph arthur** — honey & the moon — *American Pie 3-The Wedding-UK_*
-- **Joyner Lucas** — Duck Duck Goose — *Duck Duck Goose - Single*
-- **Joyner Lucas & Chris Brown** — I Don't Die — *I Don't Die - Single*
-- **Joyner Lucas & Chris Brown** — Stranger Things — *Stranger Things - Single*
-- **Joyner Lucas & J. Cole** — Your Heart — *Your Heart - Single*
-- **Kid Cudi** — Day 'n' Nite (Crookers Remix) — *Day 'n' Nite (Crookers Remix) - Single*
-- **Linda Ronstadt** — You're No Good — *Super 70's Disc 2*
-- **LINKIN PARK x STEVE AOKI** — A LIGHT THAT NEVER COMES — *Recharged*
-- **LL Cool J** — Life As... — *All New Songs From The Motion Picture: Street Fighter*
-- **Lyrical Lemonade, Juice WRLD & Cordae** — Doomsday — *Doomsday - Single*
-- **Mary J Blige ft Jadakiss  Fabo** — Family Affair(rmx) — *Streetsweepers Presents Ruff R*
-- **Marylin Manson** — This Is The New Shit -21st — *Matrix Reloaded @ 21st Century*
-- **MC Hammer Feat. Deion Sanders** — Straight To My Feet — *All New Songs From The Motion Picture: Street Fighter*
-- **Meek Mill** — Ima Boss (Remix) [feat. T.I., Birdman, Lil' Wayne, DJ Khaled, Rick Ross & Swizz Beatz] — *Ima Boss (Remix) (feat. T.I., Birdman, Lil' Wayne, DJ Khaled, Rick Ross & Swizz Beatz)*
-- **Michael Bublé** — Everything — *Call Me Irresponsible (Bonus Track Version)*
-- **Middle Class Rut** — New Low — *No Name No Color (Deluxe Edition)*
-- **Middle Class Rut** — New Low — *No Name No Color (Deluxe Edition)*
-- **Mike Shinoda** — Fine — *fine - Single*
-- **Miley Cyrus** — Edge of Midnight (Midnight Sky Remix) [feat. Stevie Nicks] — *Plastic Hearts (Apple Music Backyard Sessions Edition)*
-- **Mos Def and Pharoahe Monch (ft** — Oh No — *Lyricist Lounge Vol 2 (RETAIL)*
-- **Mr.Cheeks f/ Missy and Puffy** — Lights, Camera, Action Remix — *Mick Boogie Vol. 4: Ice Cream*
-- **Nas** — One On One — *All New Songs From The Motion Picture: Street Fighter*
-- **Nas ft. Braveheartz** — Oochie Wally (rmx) — *DJ Clue-Hev. E. Components Par*
-- **Nate Dogg f/ Fabolous** — I Got Love (remix) — *2001 Blazin Hip-Hop And R & B vol 21*
-- **Nelly** — Come Over — *???? - - - [:h0odLuMz  Ish:]*
-- **Nelly & The Teamsters** — Never Let 'Em C U Sweat — *Country Grammar*
-- **Orchestra On The Half Shell** — Cowabunga — *Teenage Mutant Ninja Turtles 2 - The Secret Of The Ooze - Soundtrack*
-- **Orchestra On The Half Shell** — Tokka And Rahzar - The Monster Mix — *Teenage Mutant Ninja Turtles 2 - The Secret Of The Ooze - Soundtrack*
-- **Orgy** — Blue Monday — *New Title (226)*
-- **Outkast** — The Whole World — *The Whole World(Promo CDS)*
-- **Paris** — Street Soldier — *All New Songs From The Motion Picture: Street Fighter*
-- **Paul Rosenberg** — Paul (Skit) — *Kamikaze*
-- **Petey Pablo** — Raise Up (remix) — *Raise Up(Real Cd Single)*
-- **Pitbull** — I Know You Want Me (Calle Ocho) [More English Extended Mix] — *I Know You Want Me (Calle Ocho) - EP*
-- **Pitbull** — I Know You Want Me (Calle Ocho) [More English Extended Mix] — *I Know You Want Me (Calle Ocho) - EP*
-- **Pitbull** — Shut It Down (feat. Akon) — *Rebelution (Bonus Track Version)*
-- **PRhyme Feat. Logic** — Mode — *Southpaw (Music From And Inspired By The Motion Picture)*
-- **R. Kelly And Jay-Z** — Take You Home With Me — *The Best Of Both Worlds (Retai*
-- **Rally Ral** — Something Kinda Funky — *All New Songs From The Motion Picture: Street Fighter*
-- **Rhino Bucket** — Ride With Yourself — *Wayne's World*
-- **Rob Bailey & The Hustle Standard Feat. Busta Rhymes, KXNG Crooked & Tech N9ne** — Beast (Southpaw Remix) — *Southpaw (Music From And Inspired By The Motion Picture)*
-- **Run DMC** — Its Tricky — *Cant Hardly Wait*
-- **Sauf Keita** — Tomorrow — *Va-Ali-OST*
-- **SinVamp5-Stray Cats** — Stray Cat Strut.
-- **Sylar** — Points of Authority — *Points of Authority - Single*
-- **Tech N9ne** — I Been Thru a Lot (feat. Stige) — *I Been Thru a Lot (feat. Stige) - Single*
-- **The B.U.M.S** — It's A Street Fight — *All New Songs From The Motion Picture: Street Fighter*
-- **The Fray** — Heartless (Swinghouse Session) — *Heartless (Swinghouse Session) - Single*
-- **The Fray** — Heartless (Swinghouse Session) — *Heartless (Swinghouse Session) - Single*
-- **The Pharcyde** — Pandemonium — *All New Songs From The Motion Picture: Street Fighter*
-- **The Veer Union & Crispin Earl** — I Will Make It Out (Acoustic) — *I Will Make It Out - EP*
-- **The Weeknd** — Wicked Games — *Southpaw (Music From And Inspired By The Motion Picture)*
-- **Tommee Profitt** — In the End (feat. Fleurie & Jung Youth) — *In the End - Single*
-- **UNH Pimpin** — in the mub
-- **Usher Feat. Lil' Jon and Ludac** — Yeah — *Yeah (Promo CDS)*
-- **Vanilla Ice** — Ninja Rap — *Teenage Mutant Ninja Turtles 2 - The Secret Of The Ooze - Soundtrack*
-- **Wage War** — Godspeed (Stripped) — *Godspeed (Stripped) - Single*
-- **Warren G** — And You Know That (feat. Ty Dolla $ign) — *And You Know That (feat. Ty Dolla $ign) - Single*
-- **Warren G** — Regulate — *Once Upon A Time in 94*
-- **Will Smith Feat. Coko** — Men In Black — *Big Willie Style*
-- **Zhané** — Hey Mr. DJ — *RNB Story, Vol. 1*
