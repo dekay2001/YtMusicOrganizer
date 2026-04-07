@@ -2,9 +2,12 @@ import os
 import sys
 
 import bolt
-import behave_restful.bolt_behave_restful as bbr
 
-bolt.register_module_tasks(bbr)
+try:
+    import behave_restful.bolt_behave_restful as bbr
+    bolt.register_module_tasks(bbr)
+except ImportError:
+    pass  # behave-restful is optional
 
 bolt.register_task('clear-pyc', [
     'delete-pyc',

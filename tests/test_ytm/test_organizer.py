@@ -78,12 +78,12 @@ class TestSongUploads(unittest.TestCase):
             'album': 'album', 
             'year': '1994'}]}
 
-    def search(self, query, filter_str, limit):
+    def search(self, query, filter=None, limit=None):
         self.special_query = query
-        self.special_filter = filter_str
+        self.special_filter = filter
         self.special_limit = limit
         return [{'resultType': 'album', 'year': '1994'}]
-    
+
     def expect_search(self, query, filter_str, limit):
         assert_that(self.special_query).is_equal_to(query)
         assert_that(self.special_filter).is_equal_to(filter_str)
@@ -102,12 +102,14 @@ class TestSongInfo(unittest.TestCase):
         assert_that(self.song.year).is_none()
         
     def test_to_json(self):
-        assert_that(self.song.to_json()).is_equal_to({
-            'name': 'name',
-            'artist': 'artist',
-            'album': 'album',
-            'year': None
-        })
+        result = self.song.to_json()
+        assert_that(result['name']).is_equal_to('name')
+        assert_that(result['artist']).is_equal_to('artist')
+        assert_that(result['album']).is_equal_to('album')
+        assert_that(result['year']).is_none()
+        assert_that(result['genres']).is_equal_to([])
+        assert_that(result['tags']).is_equal_to([])
+        assert_that(result['source']).is_equal_to('unknown')
         
     def test_lookup_year_populates_year(self):
         result = self.song.lookup_year(test_client=self.ytmusic_double)
@@ -115,18 +117,18 @@ class TestSongInfo(unittest.TestCase):
         assert_that(self.song.year).is_equal_to('1994')
         self.expect_search('artist album', 'albums', 1)
         
-    def search(self, query, filter_str, limit):
+    def search(self, query, filter=None, limit=None):
         self.special_query = query
-        self.special_filter = filter_str
+        self.special_filter = filter
         self.special_limit = limit
         return [{'resultType': 'album', 'year': '1994'}]
-    
+
     def expect_search(self, query, filter_str, limit):
         assert_that(self.special_query).is_equal_to(query)
         assert_that(self.special_filter).is_equal_to(filter_str)
         assert_that(self.special_limit).is_equal_to(limit)
-        
-        
+
+
 class TestReader(unittest.TestCase):
     def setUp(self):
         self.reader = ReaderSpy()
