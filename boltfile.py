@@ -6,7 +6,7 @@ import bolt
 try:
     import behave_restful.bolt_behave_restful as bbr
     bolt.register_module_tasks(bbr)
-except Exception:
+except ImportError:
     pass  # behave-restful is optional
 
 bolt.register_task('clear-pyc', [

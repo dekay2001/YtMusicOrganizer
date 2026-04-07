@@ -141,6 +141,9 @@ class SongInfo:
 
     def lookup_year(self, test_client=None):
         client = test_client
+        if client is None:
+            logging.warning(f'No client provided for year lookup of {self.name}')
+            return None
         results = client.search(f"{self.artist} {self.album}", filter='albums', limit=1)
         self._add_year(results)
         if self.year:

@@ -160,8 +160,8 @@ class PlaylistGenerator:
 
         for song in self._songs:
             placed = False
+            song_tags = [t.lower() for t in (song.tags or [])]
             for mood, keywords in MOOD_BUCKETS.items():
-                song_tags = [t.lower() for t in (song.tags or [])]
                 if any(kw in song_tags for kw in keywords):
                     buckets[mood].append(song)
                     placed = True

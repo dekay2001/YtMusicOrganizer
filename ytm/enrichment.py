@@ -93,9 +93,11 @@ class Enricher:
 
             if _PYLAST_AVAILABLE and self._lastfm:
                 tags, similar = self._lfm_lookup(song)
-                enriched['tags'] = tags
-                enriched['similar_artists'] = similar
-                song.tags = tags
+                if tags:
+                    enriched['tags'] = tags
+                    song.tags = tags
+                if similar:
+                    enriched['similar_artists'] = similar
 
             if enriched:
                 self._cache[cache_key] = enriched

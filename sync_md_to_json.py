@@ -6,6 +6,7 @@ def sync():
     md_file = Path('my_data_files/songs-by-year.md')
     songs_json_file = Path('my_data_files/songs.json')
     by_year_json_file = Path('my_data_files/songs-by-year.json')
+    by_year_json_file.parent.mkdir(parents=True, exist_ok=True)
 
     if not md_file.exists():
         print(f"Error: {md_file} not found")

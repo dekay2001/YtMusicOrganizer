@@ -53,7 +53,6 @@ def _similarity(a: str, b: str) -> int:
         return 0
     if a == b:
         return 100
-    longer = max(len(a), len(b))
     # Count common characters using a sliding window approach
     matches = 0
     b_chars = list(b)
